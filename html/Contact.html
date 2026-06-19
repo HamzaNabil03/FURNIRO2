@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+
+    <link rel="stylesheet" href="../css/shop.css">
+    <link rel="icon" href="../imges/Logos-05.svg">
+
+
+
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+
+<head>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary position-sticky top-0 z-3">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center m-0" href="Home.html">
+            <img src="../imges/Logos-05.svg" alt="Furniro Logo" height="36">
+            <h3 class="mb-0 ms-2">Furniro</h3>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+            aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0 text-center">
+                <li class="nav-item"><a class="nav-link px-4 active" href="Home.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link px-4" href="Shop.html">Shop</a></li>
+                <li class="nav-item"><a class="nav-link px-4" href="About.html">About</a></li>
+                <li class="nav-item"><a class="nav-link px-4" href="Contact.html">Contact</a></li>
+            </ul>
+            <div class="d-flex align-items-center gap-3 mt-2 mt-lg-0 justify-content-center">
+                <i class="fa-regular fa-user fs-5"></i>
+                
+                <i class="fa-regular fa-heart fs-5"></i>
+                <div class="position-relative" role="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#cartOffcanvas">
+                    <i class="fa-solid fa-cart-shopping fs-5"></i>                    <span id="cartBadge"
+                        class="position-absolute top-0 start-100 translate-middle badge rounded-pill text-white d-none"
+                        style="font-size:10px; background:#B88E2F; display:none !important;"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+    <main class="d-flex justify-content-center align-items-center">
+        <div class="d-flex flex-column align-items-center">
+            <img class="img-fluid" src="../imges/Logos-05.svg" alt="" width="50%">
+            <h1>Shop</h1>
+            <h6 class="d-flex">
+                <a class="nav-link" href="#">Home</a>
+                >
+                <a class="nav-link" href="Contact.html">contact</a>
+
+            </h6>
+        </div>
+
+    </main>
+    <section class="container py-5 get">
+        <div class="row justify-content-center text-center mb-4">
+            <h2 class="fw-bold">Get In Touch With Us</h2>
+            <p class="text-muted w-75 mx-auto">
+                For More Information About Our Product & Services, Please Feel Free To Drop Us An Email.
+                Our Staff Always Be There To Help You Out. Do Not Hesitate!
+            </p>
+        </div>
+
+        <div class="row g-5">
+            <!-- LEFT SIDE INFO -->
+            <div class="col-12 col-md-4">
+                <div class="d-flex mb-4">
+                    <i class="bi bi-geo-alt fs-3 me-3"></i>
+                    <div>
+                        <h5 class="fw-bold"> <i class="fa-sharp fa-solid fa-location-dot"></i>Address</h5>
+                        <p class="mb-0 text-muted">236 5th SE Avenue, New<br>York NY10000, United States</p>
+                    </div>
+                </div>
+
+                <div class="d-flex mb-4">
+                    <i class="bi bi-telephone fs-3 me-3"></i>
+                    <div>
+                        <h5 class="fw-bold"><i class="fa-solid fa-phone"></i> Phone</h5>
+                        <p class="mb-0 text-muted">Mobile: (+84) 546-6789<br>Hotline: (+84) 456-0709</p>
+                    </div>
+                </div>
+
+                <div class="d-flex">
+                    <i class="bi bi-clock fs-3 me-3"></i>
+                    <div>
+                        <h5 class="fw-bold"><i class="fa-solid fa-clock"></i>Working Time</h5>
+                        <p class="mb-0 text-muted">
+                            Monday-Friday: 9:00–22:00<br>
+                            Saturday–Sunday: 9:00–21:00
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE FORM -->
+            <div class="col-12 col-md-8">
+                <form class="row g-3">
+
+                    <div class="col-12">
+                        <label class="fw-semibold">Your name</label>
+                        <input type="text" class="form-control w-100 p-4" placeholder="Alex">
+                    </div>
+
+                    <div class="col-12">
+                        <label class="fw-semibold">Email address</label>
+                        <input type="email" class="form-control w-100 p-4" placeholder="abc@gmail.com">
+                    </div>
+
+                    <div class="col-12">
+                        <label class="fw-semibold">Subject</label>
+                        <input type="text" class="form-control w-100 p-4" placeholder="This is optional">
+                    </div>
+
+                    <div class="col-12">
+                        <label class="fw-semibold">Message</label>
+                        <textarea class="form-control w-100" rows="4" placeholder="I'd like to ask about..."></textarea>
+                    </div>
+
+                    <div class="col-12">
+                        <button class="btn w-25 py-2" style="background:#caa56b; color:white;">Submit</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div class="x1">
+        <section class="c container d-flex align-items-center gap-5 flex-wrap">
+            <div class="d-flex justify-content-center gap-3">
+                <img src="../imges/Vector.svg" alt="">
+                <div class="d-flex align-items-start flex-column">
+                    <h6>High Quality</h6>
+                    <p>crafted from top materials</p>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center gap-3">
+                <img src="../imges/warr.svg" alt="">
+                <div class="d-flex align-items-start flex-column">
+                    <h6>Warranty Protection</h6>
+                    <p>Over 2 years</p>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center gap-3">
+                <img src="../imges/free.svg" alt="">
+                <div class="d-flex align-items-start flex-column">
+                    <h6>Free Shipping</h6>
+                    <p>Order over 150 $</p>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center gap-3">
+                <img src="../imges/sup.svg" alt="">
+                <div class="d-flex align-items-start flex-column">
+                    <h6>24 / 7 Support</h6>
+                    <p>Dedicated support</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+    <footer class="container text-center mx-auto row row-cols-1 row-cols-sm-2 row-cols-md-5 py-5 my-5 border-top">
+        <div class="col mb-3 mx-4"> <a href="/"
+                class="d-flex align-items-center mb-3 link-body-emphasis text-decoration-none" aria-label="Bootstrap">
+                <h3>Funiro.</h3>
+            </a>
+            <p class="text-body-secondary">400 University Drive Suite 200 Coral Gables,
+                FL 33134 USA</p>
+        </div>
+
+        <div class="col mb-6">
+            <h5>Links</h5>
+            <ul class="nav flex-column">
+                <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li>
+                <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Shop</a></li>
+                <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li>
+                <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li>
+                <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Contact</a></li>
+            </ul>
+        </div>
+        <div class="col mb-6">
+            <h5>Help</h5>
+            <ul class="nav flex-column">
+                <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Payment Options</a></li>
+                <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Returns</a></li>
+                <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Privacy Policies</a></li>
+
+            </ul>
+        </div>
+        <div class="col mb-6">
+            <h5>Newsletter</h5>
+            <ul class="nav flex-column">
+                <form class="d-flex border-bottom pb-1" style="max-width: 400px;">
+                    <input type="email" class="form-control border-0 shadow-none p-0 mx-2"
+                        placeholder="Enter Your Email Address">
+                    <button type="submit"
+                        class="btn btn-link text-dark text-uppercase fw-bold p-0 ms-4">Subscribe</button>
+                </form>
+            </ul>
+        </div>
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</head>
